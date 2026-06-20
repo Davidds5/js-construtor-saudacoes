@@ -17,6 +17,11 @@ form.addEventListener("submit", (e) => {
 
     const nomeCompleto = formatName(nome, sobrenome);
 
-    resultado.textContent = `${saudacaoTraduzida}, ${nomeCompleto}!`;
+
+    const deveTraduzir = document.querySelector("#traduzir-checkbox").checked
+
+    const saudacaofinal = deveTraduzir ? traduzir(saudacaoIngles) : saudacaoIngles;
+
+    resultado.textContent = `${saudacaofinal}, ${nomeCompleto}!`;
 })
 

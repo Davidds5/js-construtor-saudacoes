@@ -5,6 +5,5 @@ export function traduzir(mensagem){
     "Good evening": "Boa noite"
     }
     return dicionarioPt[mensagem] || mensagem
-    
-    
+  
 }

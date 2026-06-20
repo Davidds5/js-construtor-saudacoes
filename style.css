@@ -18,6 +18,16 @@ body {
     color: #f8fafc;
 }
 
+/* Container para alinhar card e resultado */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 350px;
+}
+
 /* Formulário com efeito de vidro (Glassmorphism) */
 form {
     background: rgba(255, 255, 255, 0.05);
@@ -30,10 +40,10 @@ form {
     display: flex;
     flex-direction: column;
     gap: 15px;
-    width: 350px;
+    width: 100%;
 }
 
-input, select {
+input[type="text"], select {
     width: 100%;
     padding: 12px;
     background: rgba(15, 23, 42, 0.6);
@@ -44,8 +54,27 @@ input, select {
     transition: 0.3s;
 }
 
-input:focus, select:focus {
+input[type="text"]:focus, select:focus {
     border-color: #6366f1; /* Borda roxa ao focar */
+}
+
+/* Alinhamento elegante do Checkbox */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #cbd5e1;
+    user-select: none;
+    margin: 5px 0;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #6366f1; /* Cor roxa para o checkbox marcado */
+    cursor: pointer;
 }
 
 button {
@@ -67,9 +96,9 @@ button:hover {
 
 /* Estilo do resultado */
 h2#resultado {
-    position: absolute;
-    bottom: 20%;
     font-size: 24px;
     color: #e0e7ff;
     text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    text-align: center;
+    min-height: 36px; /* Evita que o layout "pule" quando o resultado aparece */
 }
