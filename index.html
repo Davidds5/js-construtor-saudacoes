@@ -7,28 +7,23 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <form id="meu-formulario">
-            <input type="text" id="nome" placeholder="nome" required>
-            <input type="text" id="sobrenome" placeholder="sobrenome" required>
-            
-            <select id="momento">
-                <option value=""> Escolha um momento</option>
-                <option value="morning">morning</option>
-                <option value="afternoon">afternoon</option>
-                <option value="evening">evening</option>
-            </select>
+    <form id="meu-formulario">
+        <input type="text" id="nome" placeholder="nome" required><br>
+        <input type="text" id="sobrenome" placeholder="sobrenome" required><br>
+        <select id="momento">
+            <option value=""> Escolha um momento</option>
+            <option value="morning">morning</option>
+            <option value="afternoon">afternoon</option>
+            <option value="evening">evening</option>
+        </select>
+        <label>
+            <input type="checkbox" id="traduzir-checkbox">Traduzir para o Português
+        </label>
+        <button type="submit">Gerar</button>
+        
+    </form>
 
-            <label class="checkbox-label">
-                <input type="checkbox" id="traduzir-checkbox">
-                <span>Traduzir para o Português</span>
-            </label>
-            
-            <button type="submit">Gerar</button>
-        </form>
-
-        <h2 id="resultado"></h2>
-    </div>
+    <h2 id="resultado"></h2>
     <script type="module" src="script.js"></script>
 
     
